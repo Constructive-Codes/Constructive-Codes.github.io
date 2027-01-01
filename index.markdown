@@ -14,9 +14,9 @@ list_title: ' '
 <br>
 <br>
 <br>
-***November 12, 2026***: There is a wide gap between upper and lower bounds on the maximum number of Mutually Orthogonal Latin Squares (MOLS) that can be constructed, for non-prime-power orders.  It remains quite unclear whether our current constructions of sets of MOLS are anywhere close to optimal.  This work makes substantial incremental progress on constructing new sets of MOLS to improve lower bounds for small orders.
+**November 12, 2026**: There is a wide gap between upper and lower bounds on the maximum number of Mutually Orthogonal Latin Squares (MOLS) that can be constructed, for non-prime-power orders.  It remains quite unclear whether our current constructions of sets of MOLS are anywhere close to optimal.  This work makes substantial incremental progress on constructing new sets of MOLS to improve lower bounds for small orders.
 
-C.D. Rosin. (November 2026) "Improved Lower Bounds for Mutually Orthogonal Latin Squares (MOLS) at 33 Orders." [https://arxiv.org/pdf/2611.16299](https://arxiv.org/pdf/2611.16299)
+C.D. Rosin. (November 2026) "Improved Lower Bounds for Mutually Orthogonal Latin Squares (MOLS) at 33 Orders." [https://arxiv.org/pdf/2611.16299](https://arxiv.org/pdf/2611.16299). [https://github.com/Constructive-Codes/MOLS](https://github.com/Constructive-Codes/MOLS).
 
 **July 30, 2026**: N. Itty, C.D. Rosin, C. Carstensen, D. Reichman. (July 2026) "Improved lower bounds for the Shannon capacity of odd cycles." [https://arxiv.org/pdf/2607.21517](https://arxiv.org/pdf/2607.21517)
 
