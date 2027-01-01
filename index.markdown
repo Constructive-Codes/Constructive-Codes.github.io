@@ -4,7 +4,7 @@ list_title: ' '
 ---
 
 ![equidistant](equidistant.png){: style="float: left; margin-right: 1em;" width="250"}
-## Let's see if we can use code generation to construct novel solutions to interesting problems.  This page lists results obtained using the Constructive Protocol [CPro1](https://github.com/Constructive-Codes/CPro1).
+## New ways to construct solutions to interesting problems.
 <br>
 <br>
 <br>
@@ -14,6 +14,8 @@ list_title: ' '
 <br>
 <br>
 <br>
+**July 30, 2026**: C.D. Rosin. (March 2026) "Improved lower bounds for the Shannon capacity of odd cycles." [https://arxiv.org/pdf/2607.21517](https://arxiv.org/pdf/2607.21517)
+
 **March 2, 2026**: New constant weight binary codes, constructed by two heuristics created by [CPro1](https://github.com/Constructive-Codes/CPro1).  One of the heuristics is a novel greedy approach based on distance histograms.    
 
 C.D. Rosin. (March 2026) "Automated Discovery of Improved Constant Weight Binary Codes." [https://arxiv.org/pdf/2603.00174](https://arxiv.org/pdf/2603.00174)
