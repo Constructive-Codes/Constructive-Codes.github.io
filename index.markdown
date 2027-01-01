@@ -3,7 +3,7 @@ layout: home
 list_title: ' '
 ---
 
-![equidistant](equidistant.png){: style="float: left; margin-right: 1em;" width="250"}
+![mols22](mols22.png){: style="float: left; margin-right: 1em;" width="250"}
 ## New ways to construct solutions to interesting problems.
 <br>
 <br>
